@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Collapsible Sidebar</title>
+  <link rel="stylesheet" href="styles.css" />
+  <!-- Font Awesome CDN for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Overlay for mobile and focus -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <aside class="sidebar closed" id="sidebar" aria-label="Sidebar" tabindex="0">
+    <div class="logo">
+      <img src="https://placehold.co/40x40?text=LOGO" alt="Company Logo" class="logo-img"/>
+      <span class="logo-text">Company</span>
+    </div>
+    <nav>
+      <ul>
+        <li class="active"><a href="#"><i class="fa-solid fa-house icon"></i><span class="text">Home</span></a></li>
+        <li><a href="#"><i class="fa-solid fa-folder icon"></i><span class="text">Projects</span></a></li>
+        <li><a href="#"><i class="fa-solid fa-chart-line icon"></i><span class="text">Reports</span></a></li>
+        <li><a href="#"><i class="fa-solid fa-cog icon"></i><span class="text">Settings</span></a></li>
+        <li><a href="#"><i class="fa-solid fa-circle-question icon"></i><span class="text">Help</span></a></li>
+      </ul>
+    </nav>
+    <button class="toggle-btn" id="toggleBtn" aria-label="Toggle Sidebar" tabindex="0">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </aside>
+
+  <main class="main-content">
+    <h1>Welcome back!</h1>
+    <p>This is the main content. The sidebar is now more visually realistic and interactive.</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
